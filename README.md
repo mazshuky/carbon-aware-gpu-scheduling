@@ -1,2 +1,1 @@
-# carbon-aware-gpu-scheduling
-Comparing GA and PSO on carbon- and cost-aware GPU job scheduling, using Alibaba cluster traces and Malaysian grid data.
+# Discrete vs Continuous Search: A Comparative Study of GA and PSO for Carbon- and Cost-Aware GPU Scheduling on the Malaysian Grid
